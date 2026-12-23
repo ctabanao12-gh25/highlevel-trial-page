@@ -1,0 +1,45 @@
+.hl-trial .tm-hand { position: absolute; right: 48px; bottom: 6px; width: 28px; filter: drop-shadow(0 5px 7px rgb(3 16 29 / .35)); } .hl-trial .tm-hand .hand { width: 28px; color: #0A7A33; }
+.js .hl-trial .term.is-on .tm-hand { animation: hand-in 1300ms 500ms var(--ease-move) both; } @keyframes hand-in { from { opacity: 0; transform: translate(-120px, -90px); } 80% { transform: none; } 90% { transform: scale(.82); } }
+.hl-trial .terms .end-copy { grid-template-rows: 1fr; align-content: stretch; gap: 14px; padding: 34px; border-radius: 22px; background: linear-gradient(180deg, var(--sky-1) 0, var(--sky-2) 30%, var(--sky-3) 66%, var(--sky-4) 104%); }
+.hl-trial .end-plan { align-self: start; width: 100%; padding: 6px 22px; border-radius: 17px; }
+.hl-trial .end-plan li { padding: 17px 0 18px; } .hl-trial .end-plan li + li { border-top: 1px solid rgb(255 255 255 / .1); }
+.hl-trial .end-plan small { display: block; margin-bottom: 2px; font: 500 .875rem/1.4 var(--font); color: var(--sky-5); } .hl-trial .end-plan b { font: 600 1.0625rem/1.4 var(--font); } .hl-trial .terms .end-copy .btn { width: 100%; margin-top: 14px; min-height: 56px; border-radius: 10px; }
+.hl-trial .terms .end-copy h2 { font-size: clamp(1.625rem, 1rem + 1.5vw, 2.25rem); line-height: 1.16; }
+@media (max-width: 1099px) {
+  .hl-trial .wf { grid-template-columns: 60px minmax(0, 1fr); } .hl-trial .wf-menu > span:not(.hl-mark) { font-size: 0; justify-content: center; gap: 0; } .hl-trial .wf-menu .hl-mark { margin-left: 6px; }
+  .hl-trial .wf-main { grid-template-columns: minmax(0, 1fr) 204px; } .hl-trial .wf-pal > span { gap: 8px; font-size: 12.5px; } .hl-trial .wf-pal > span:last-child { display: none; }
+  .hl-trial .help-copy { padding-inline: 20px; } .hl-trial .hp-card, .hl-trial .hp-call { inset-inline: 18px; } .hl-trial .hp-line { inset-inline: 18px; } .hl-trial .hp-time b { font-size: 54px; } .hl-trial .hp-acts { padding-inline: 10px; gap: 6px; }
+  .hl-trial .terms-grid { grid-template-columns: minmax(0, 1fr); } .hl-trial .terms .end-copy .btn { width: auto; }
+}
+@media (max-width: 899px) {
+  .hl-trial .hero.hero-bdr { background: linear-gradient(180deg, var(--sky-1) 0, var(--sky-2) 48%, var(--sky-3) 66%, var(--sky-4) 81%, var(--sky-5) 92%, var(--color-bg-page) 100%); }
+  .hl-trial .wf-node { gap: 9px; padding: 0 10px; } .hl-trial .wf-node > i { width: 36px; height: 36px; } .hl-trial .wf-node { grid-template-columns: 36px minmax(0, 1fr) auto; }
+  .hl-trial .help-always { --arc: 104deg; } .hl-trial .days-stage { max-width: 464px; margin: 30px auto 0; }
+  .hl-trial .helps { grid-template-columns: minmax(0, 1fr); } .hl-trial .help { height: 500px; } .hl-trial .hp-card, .hl-trial .hp-call { inset-inline: max(20px, 50% - 190px); } .hl-trial .hp-line { inset-inline: max(20px, 50% - 190px); }
+  .hl-trial .wf-top .u-tabs { display: none; }
+}
+@media (max-width: 1199px) { .hl-trial .leg-art { padding: 22px; } .hl-trial .hub { grid-template-columns: 156px minmax(12px, 1fr) 84px minmax(12px, 1fr) 156px; } .hl-trial .hub li { gap: 9px; padding: 0 8px; font-size: 12.5px; } .hl-trial .hub li i { width: 32px; height: 32px; } .hl-trial .hub li .ic { width: 17px; height: 17px; } .hl-trial .hub-core { width: 84px; height: 84px; border-radius: 25px; } .hl-trial .hub-core .hl-mark { width: 46px; height: 46px; } .hl-trial .hub-core .hl-mark img { height: 45px; } .hl-trial .ai ol { gap: 18px; } .hl-trial .ai ol li + li::before { width: 18px; } .hl-trial .ai-foot p { padding: 13px 14px; } }
+@media (max-width: 899px) { .hl-trial .path { gap: 48px; } .hl-trial .leg { grid-template-columns: minmax(0, 1fr); gap: 24px; } .hl-trial .leg::before { bottom: -48px; } .hl-trial .leg:first-child::before { top: 14px; } .hl-trial .leg:last-child::before { display: none; } .hl-trial .leg-art { margin-left: 44px; } }
+@media (max-width: 599px) {
+  .hl-trial .hero-bdr { padding-bottom: 64px; }
+  .hl-trial .rep-line .av { width: 40px; height: 40px; }
+  .hl-trial .bdr-go .btn { width: 100%; }
+  .hl-trial .bdr-go .under { font-size: .8125rem; }
+  .hl-trial .days-stage { margin-top: 24px; } .hl-trial .days { padding: 20px 18px; border-radius: 20px; } .hl-trial .days li { height: 38px; } .hl-trial .days ol { gap: 5px; }
+  .hl-trial .bdr-stage { margin-top: 40px; } .hl-trial .bdr-stage .rim { margin-inline: -10px; }
+  .hl-trial .wf { grid-template-columns: minmax(0, 1fr); height: 456px; } .hl-trial .wf-menu, .hl-trial .wf-pal, .hl-trial .wf-top .stack { display: none; } .hl-trial .wf-main { grid-template-columns: minmax(0, 1fr); } .hl-trial .wf-top { gap: 10px; padding: 0 14px; } .hl-trial .wf-pub { margin-left: auto; } .hl-trial .wf-top > b { font-size: 13.5px; }
+  .hl-trial .wf-canvas { grid-template-rows: 62px 34px 62px 34px 62px 34px 62px; } .hl-trial .wf-slot { height: 62px; width: calc(100% - 16px); } .hl-trial .s-form, .hl-trial .s-wait, .hl-trial .s-opp { width: 214px; }
+  .hl-trial .wf-node { grid-template-columns: 32px minmax(0, 1fr) auto; gap: 6px; padding: 0 8px; font-size: 13px; } .hl-trial .wf-node > i { width: 32px; height: 32px; border-radius: 8px; } .hl-trial .wf-node > i .ic { width: 17px; height: 17px; } .hl-trial .wf-node small { font-size: 11.5px; } .hl-trial .wf-node .av { width: 20px; height: 20px; font-size: 7.5px; }
+  .hl-trial .ln-sms, .hl-trial .ln-email { height: 18px; margin-top: 16px; } .hl-trial .ln-sms::before, .hl-trial .ln-email::before { height: 16px; } .hl-trial .ln-wait { height: 18px; } .hl-trial .ln-wait::after { height: 16px; } .hl-trial .ln-opp { height: 34px; }
+  .hl-trial .leg-copy { padding-left: 32px; } .hl-trial .leg-copy > p { font-size: 1.0625rem; } .hl-trial .leg-art { z-index: 1; margin-left: 0; height: 400px; padding: 16px; border-radius: 20px; }
+  .hl-trial .mail header { padding: 18px 18px 0; } .hl-trial .mail-title { padding: 16px 18px 14px; font-size: 21px; } .hl-trial .mail li { margin: 0 18px; font-size: 13.5px; gap: 10px; } .hl-trial .mail li span { font-size: 13px; } .hl-trial .mail-reply { margin: 6px 18px 18px; }
+  .hl-trial .hub { grid-template-columns: 100px minmax(8px, 1fr) 60px minmax(8px, 1fr) 100px; } .hl-trial .hub-top { margin-bottom: 26px; } .hl-trial .hub ul { grid-template-rows: repeat(3, 76px); gap: 12px; } .hl-trial .hub li { display: grid; justify-items: center; align-content: center; gap: 5px; padding: 0 2px; font-size: 11.5px; line-height: 1.3; } .hl-trial .hub li i { width: 30px; height: 30px; border-radius: 9px; } .hl-trial .hub > svg { height: 236px; } .hl-trial .hub-core { width: 60px; height: 60px; border-radius: 19px; box-shadow: 0 0 0 6px rgb(255 255 255 / .5), 0 24px 36px -16px rgb(7 34 61 / .8); } .hl-trial .hub-core .hl-mark { width: 34px; height: 34px; } .hl-trial .hub-core .hl-mark img { height: 33px; }
+  .hl-trial .ai { gap: 12px; } .hl-trial .ai-ask { padding: 14px 18px 18px; } .hl-trial .ai-ask p { font-size: 18px; } .hl-trial .ai ol { gap: 12px; } .hl-trial .ai ol li { padding: 13px 4px 12px; font-size: 12px; } .hl-trial .ai ol li + li::before { width: 12px; } .hl-trial .ai ol li i { width: 38px; height: 38px; } .hl-trial .ai-foot p { gap: 6px; padding: 12px 10px; } .hl-trial .ai-foot { font-size: 12.5px; } .hl-trial .ai-foot small { font-size: 12px; } .hl-trial .ai-foot .u-tick { flex: none; width: 20px; height: 20px; }
+  .hl-trial .help { height: 480px; } .hl-trial .help-copy { padding: 22px 20px 0; }
+  .hl-trial .terms dl { grid-template-columns: minmax(0, 1fr); gap: 12px; } .hl-trial .terms-grid { gap: 12px; } .hl-trial .term { height: auto; min-height: 0; border-radius: 20px; } .hl-trial .term dt { padding: 22px 22px 0; } .hl-trial .term dd { padding: 0 22px; } .hl-trial .term .term-art { height: 168px; } .hl-trial .term-usage .term-art { height: 172px; } .hl-trial .tm-card, .hl-trial .tm-win, .hl-trial .tm-usage { left: 22px; right: 22px; } .hl-trial .tm-usage { bottom: 20px; }
+  .hl-trial .terms .end-copy { padding: 22px; } .hl-trial .end-plan { margin-bottom: 14px; } .hl-trial .terms .end-copy .btn { width: 100%; }
+}
+@media (max-width: 359px) {
+  .hl-trial .wf-slot:is(.s-sms, .s-email) .av { display: none; } .hl-trial .wf-slot:is(.s-sms, .s-email) .wf-node { grid-template-columns: 28px minmax(0, 1fr); } .hl-trial .wf-slot:is(.s-sms, .s-email) .wf-node > i { width: 28px; height: 28px; } .hl-trial .wf-node { font-size: 12.5px; }
+  .hl-trial .tm-usage li { padding: 0 7px; gap: 7px; font-size: 11.5px; } .hl-trial .tm-usage i { width: 28px; height: 28px; } .hl-trial .tm-card { padding-inline: 18px; } .hl-trial .tm-card span { font-size: 15px; } .hl-trial .tm-card img { width: 90px; }
+}

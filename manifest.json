@@ -1,0 +1,137 @@
+[
+  {
+    "path": "src/bdr-page/TrialPage.tsx",
+    "bytes": 1053,
+    "sha256": "38e8cf67fa5b545b38e115d97bdefb8f202f33a148ab26cb8459877d80f31294"
+  },
+  {
+    "path": "src/bdr-page/assets/fonts/Poppins-Bold.woff2",
+    "bytes": 9844,
+    "sha256": "a20bab06968eb487835d0219eabac48ada3077530e6c5eee9c29ef3d5479fb16"
+  },
+  {
+    "path": "src/bdr-page/assets/fonts/Poppins-Medium.woff2",
+    "bytes": 9744,
+    "sha256": "0f65220d3a58e2bf0d126533eaee12f0a905f8a2adcb4c8c98a20ef37c387395"
+  },
+  {
+    "path": "src/bdr-page/assets/fonts/Poppins-Regular.woff2",
+    "bytes": 10036,
+    "sha256": "53f8041665361ec202e3bf956a1d565777c967dcd263139ea299c6917f2df3ba"
+  },
+  {
+    "path": "src/bdr-page/assets/fonts/Poppins-SemiBold.woff2",
+    "bytes": 10072,
+    "sha256": "48a0fc3591623ff7d2d0cfa0e55ce6e01449b676b2128b718d2d7a3713fb29c3"
+  },
+  {
+    "path": "src/bdr-page/assets/highlevel-black.svg",
+    "bytes": 5984,
+    "sha256": "3442c52942384961071bc480d7975dec287e455f8d0f5828b1d33e0cff70e0b8"
+  },
+  {
+    "path": "src/bdr-page/assets/highlevel-white.svg",
+    "bytes": 5963,
+    "sha256": "ca382522380f67adfa745583cdb6c72f9fa556e457f8331b18f0fe86ab9690bf"
+  },
+  {
+    "path": "src/bdr-page/behavior.ts",
+    "bytes": 14351,
+    "sha256": "848f0334b4ae2dd3ea0b28f7e8ed116e80d47f729ed795410139deb20a8286be"
+  },
+  {
+    "path": "src/bdr-page/campaign.css",
+    "bytes": 243,
+    "sha256": "6775482beafda802f8725de27a156de412486785d7596db98e75b2e68a158225"
+  },
+  {
+    "path": "src/bdr-page/links.ts",
+    "bytes": 454,
+    "sha256": "287f68e9955eaf33482a16d6e4a70363bcae0bf54314259977ff824a726827e2"
+  },
+  {
+    "path": "src/bdr-page/rep.ts",
+    "bytes": 6268,
+    "sha256": "8a8017ced262b406981672f9a166bd28654bcdc3c79ddb58cf4c42ac6dedd4db"
+  },
+  {
+    "path": "src/bdr-page/sections/Footer.tsx",
+    "bytes": 560,
+    "sha256": "32fbfc21c4af56c67dde1908d0a192fbaaa083f57efaab364bbe74ee01fac4e4"
+  },
+  {
+    "path": "src/bdr-page/sections/Hero.tsx",
+    "bytes": 13824,
+    "sha256": "62d878aff48f4b108ccd6b0816b7e3b5382cab34e8f863286a129b50c4fa9436"
+  },
+  {
+    "path": "src/bdr-page/sections/Icon.tsx",
+    "bytes": 3497,
+    "sha256": "78478a20c5af586a7a3077f0dd14d8b36cb7b96e1dd3a9f9a7dc4c97f936a58f"
+  },
+  {
+    "path": "src/bdr-page/sections/Navigation.tsx",
+    "bytes": 1503,
+    "sha256": "8d6d4daa8346f82686a06e2c1b04f49c583ac39a480c9e4bfc9a6d4523f907c5"
+  },
+  {
+    "path": "src/bdr-page/sections/Setup.tsx",
+    "bytes": 9599,
+    "sha256": "134a5837afa6cc482e4694a500a8f43d7c45df54b931850dfce54d1b607ad66b"
+  },
+  {
+    "path": "src/bdr-page/sections/Support.tsx",
+    "bytes": 6518,
+    "sha256": "0c38ff8cb66924194c71142d5b804be150ee074ea85fb510046fb466b4380238"
+  },
+  {
+    "path": "src/bdr-page/sections/Terms.tsx",
+    "bytes": 5933,
+    "sha256": "0ce1e81fa65651c6ebd1d24a4c216c33f884ce9b37642e5a031b1a49ae3b5bb1"
+  },
+  {
+    "path": "src/bdr-page/styles/01.css",
+    "bytes": 8905,
+    "sha256": "efb7e4cb110fe78ca061e2a7d2ac9dfcba2c2af83d46231548e192475bda25c3"
+  },
+  {
+    "path": "src/bdr-page/styles/02.css",
+    "bytes": 8997,
+    "sha256": "3ffb0c08473b8e330e7d4105a7c99eac3e7b76d8a5913e514abed542136cb73e"
+  },
+  {
+    "path": "src/bdr-page/styles/03.css",
+    "bytes": 8992,
+    "sha256": "e7765d937067e812548cdb5da1c357ee2ea5c2415c104311a44a2e8c601de597"
+  },
+  {
+    "path": "src/bdr-page/styles/04.css",
+    "bytes": 8956,
+    "sha256": "c19be3cef3a97caafacf796d4ca6b56aa71c72f35a6185e73efdabb7ced3d4b1"
+  },
+  {
+    "path": "src/bdr-page/styles/05.css",
+    "bytes": 8896,
+    "sha256": "86df9510d25ddfb0fbcba986780b347953763fff81a11ddf2ee2c49fcf26740c"
+  },
+  {
+    "path": "src/bdr-page/styles/06.css",
+    "bytes": 8948,
+    "sha256": "fbe3f98623a137875e8327acea7d593b705544567ecfa2195682ad9ae58d6af9"
+  },
+  {
+    "path": "src/bdr-page/styles/07.css",
+    "bytes": 8890,
+    "sha256": "389d52066e0ed616025a0ec66d6933f66ad3ad879f5a793e8fad70555a34b415"
+  },
+  {
+    "path": "src/bdr-page/styles/08.css",
+    "bytes": 8558,
+    "sha256": "27a4a8f05543e90ea2f795d9150f56bd8310063354ca9facd2eb9089874ed7cf"
+  },
+  {
+    "path": "src/bdr-page/styles/09.css",
+    "bytes": 900,
+    "sha256": "a85fda8df26882723259525a644dd09fc068a872006c1c1b7f3c0aa63293f9ea"
+  }
+]
