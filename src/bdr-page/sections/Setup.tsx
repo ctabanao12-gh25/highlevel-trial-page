@@ -7,8 +7,33 @@ export function Setup() {
     <section className="section setup" id="setup" data-section="">
       <div className="wrap">
         <h2>Here’s how we get you set up</h2>
-        <ol className="path">
-          <li className="leg leg-1">
+        <p className="with-you">
+          <span className="av av-rep " data-rep-photo="">
+            <svg className="person" viewBox="0 0 100 100" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+              <circle cx="50" cy="39" r="17" />
+              <path d="M14 104c0-23 15-38 36-38s36 15 36 38z" />
+            </svg>
+          </span>
+          <span>
+            <span className="with-rep">
+              <span data-rep="">Your rep</span>
+              {", your Trial Experience Rep, is with you through "}
+              <span className="nb">week one</span>
+              {". "}
+              <span className="nb">24/7</span>
+              {" support is there anytime."}
+            </span>
+            <span className="no-rep">
+              {"Your Trial Experience Rep is with you through "}
+              <span className="nb">week one</span>
+              {". "}
+              <span className="nb">24/7</span>
+              {" support is there anytime."}
+            </span>
+          </span>
+        </p>
+        <ol className="path" data-path="">
+          <li className="leg leg-1" data-leg="">
             <div className="leg-copy">
               <h3>Today</h3>
               <p>You’re in, and your next step is ready.</p>
@@ -65,7 +90,7 @@ export function Setup() {
               </div>
             </div>
           </li>
-          <li className="leg leg-2">
+          <li className="leg leg-2" data-leg="">
             <div className="leg-copy">
               <h3>
                 <span className="nb">Day 1</span>
@@ -157,7 +182,7 @@ export function Setup() {
               </div>
             </div>
           </li>
-          <li className="leg leg-3">
+          <li className="leg leg-3" data-leg="">
             <div className="leg-copy">
               <h3>Week 1</h3>
               <p>Your first workflow goes live.</p>
@@ -176,13 +201,13 @@ export function Setup() {
                 </li>
               </ul>
             </div>
-            <div className="leg-art" data-card="" role="img" aria-label="A sentence becomes a live workflow, your brand is approved and your A2P registration is submitted">
+            <div className="leg-art" data-card="" role="img" aria-label="A sentence becomes a workflow. It waits for your review, and so does your brand. Your A2P registration is submitted">
               <div className="ai">
                 <div className="ai-ask">
                   <header>
                     <Icon name="spark" />
                     <b>Workflow AI</b>
-                    <em className="at-pop" style={{ '--at': "3" } as React.CSSProperties}>Live</em>
+                    <em className="at-pop" style={{ '--at': "3" } as React.CSSProperties}>For review</em>
                   </header>
                   <p>
                     <span className="typed">Text and email everyone who fills in my form</span>
@@ -212,10 +237,11 @@ export function Setup() {
                   <p>
                     <span>
                       <b>Your brand</b>
-                      <small>Approved</small>
+                      <small>For review</small>
                     </span>
-                    <i className="u-tick on at-pop " style={{ '--at': "3.6" } as React.CSSProperties}>
-                      <Icon name="check" />
+                    <i className="wait at-pop" style={{ '--at': "3.600" } as React.CSSProperties}>
+                      <b />
+                      <b />
                     </i>
                   </p>
                   <p>

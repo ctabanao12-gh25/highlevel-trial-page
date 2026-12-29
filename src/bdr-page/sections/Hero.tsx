@@ -1,4 +1,3 @@
-import type React from 'react';
 import { links, photos } from '../links';
 import logoWhite from '../assets/highlevel-white.svg';
 import { Icon } from './Icon';
@@ -7,22 +6,7 @@ export function Hero() {
   return (
     <section className="hero hero-bdr" data-hero="" data-dark="" data-title-rep={"{rep} set up your HighLevel trial"} data-plans={links.plans} data-photos={JSON.stringify(photos)} data-up="">
       <div className="wrap hero-split">
-        <div className="hero-copy">
-          <p className="eyebrow rep-line">
-            <span className="av av-rep " data-rep-photo="">
-              <svg className="person" viewBox="0 0 100 100" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
-                <circle cx="50" cy="39" r="17" />
-                <path d="M14 104c0-23 15-38 36-38s36 15 36 38z" />
-              </svg>
-            </span>
-            <span>
-              <span className="with-rep">
-                <span data-rep="">Your rep</span>
-                , Trial Experience Rep
-              </span>
-              <span className="no-rep">Your Trial Experience Rep</span>
-            </span>
-          </p>
+        <div>
           <h1>
             <span className="hl-line">Welcome back.</span>
             {" "}
@@ -43,63 +27,30 @@ export function Hero() {
             </span>
             <span className="no-rep">This is the trial you just talked through. Your Trial Experience Rep is your main point of contact.</span>
           </p>
-          <div className="bdr-go">
-            <a className="btn" href={links.plans || '#'} data-missing={links.plans ? undefined : 'plan selection link'}>
-              <span>Start my 30-day trial</span>
-              <svg className="icon i-arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                <path className="shaft" d="M3 8h9" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
-                <path d="m8.5 4.2 3.8 3.8-3.8 3.8" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
-              </svg>
-            </a>
-            <p className="under">
-              {"Next, choose Starter, Unlimited or Founder. Card required. No plan charge until "}
-              <span className="nb">day 31</span>
-              . Cancel inside the platform anytime.
-            </p>
-          </div>
         </div>
-        <div className="days-stage">
-          <div className="days" data-card="">
-            <p className="days-was">
-              <s>14 days</s>
-            </p>
-            <p className="days-now">
-              <b>30 days</b>
-              <span>reserved for you</span>
-            </p>
-            <ol aria-hidden="true">
-              <li>1</li>
-              <li>2</li>
-              <li>3</li>
-              <li>4</li>
-              <li>5</li>
-              <li>6</li>
-              <li>7</li>
-              <li>8</li>
-              <li>9</li>
-              <li>10</li>
-              <li>11</li>
-              <li>12</li>
-              <li>13</li>
-              <li>14</li>
-              <li className="new" data-day="15" style={{ '--n': "0" } as React.CSSProperties}>15</li>
-              <li className="new" data-day="16" style={{ '--n': "1" } as React.CSSProperties}>16</li>
-              <li className="new" data-day="17" style={{ '--n': "2" } as React.CSSProperties}>17</li>
-              <li className="new" data-day="18" style={{ '--n': "3" } as React.CSSProperties}>18</li>
-              <li className="new" data-day="19" style={{ '--n': "4" } as React.CSSProperties}>19</li>
-              <li className="new" data-day="20" style={{ '--n': "5" } as React.CSSProperties}>20</li>
-              <li className="new" data-day="21" style={{ '--n': "6" } as React.CSSProperties}>21</li>
-              <li className="new" data-day="22" style={{ '--n': "7" } as React.CSSProperties}>22</li>
-              <li className="new" data-day="23" style={{ '--n': "8" } as React.CSSProperties}>23</li>
-              <li className="new" data-day="24" style={{ '--n': "9" } as React.CSSProperties}>24</li>
-              <li className="new" data-day="25" style={{ '--n': "10" } as React.CSSProperties}>25</li>
-              <li className="new" data-day="26" style={{ '--n': "11" } as React.CSSProperties}>26</li>
-              <li className="new" data-day="27" style={{ '--n': "12" } as React.CSSProperties}>27</li>
-              <li className="new" data-day="28" style={{ '--n': "13" } as React.CSSProperties}>28</li>
-              <li className="new" data-day="29" style={{ '--n': "14" } as React.CSSProperties}>29</li>
-              <li className="new" data-day="30" style={{ '--n': "15" } as React.CSSProperties}>30</li>
-            </ol>
-          </div>
+        <div className="offer" data-card="" data-once="">
+          <p className="offer-was">
+            <s>
+              <span className="nb">14-day trial</span>
+            </s>
+          </p>
+          <p className="offer-now">
+            <b className="stamp">
+              <span className="nb">30-day trial</span>
+            </b>
+          </p>
+          <a className="btn" href={links.plans || '#'} data-missing={links.plans ? undefined : 'plan selection link'}>
+            <span>Start my 30-day trial</span>
+            <svg className="icon i-arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path className="shaft" d="M3 8h9" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
+              <path d="m8.5 4.2 3.8 3.8-3.8 3.8" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
+            </svg>
+          </a>
+          <p className="under">
+            {"Next, choose Starter, Unlimited or Founder. Card required. No plan charge until "}
+            <span className="nb">day 31</span>
+            . Cancel inside the platform anytime.
+          </p>
         </div>
       </div>
       <div className="wrap bdr-stage">

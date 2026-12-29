@@ -34,6 +34,27 @@ export function startRep(): () => void {
   if (plans && location.search && !plans.startsWith('#'))
     $$('a.btn').filter(a => a.getAttribute('href') === plans).forEach(a => { a.href = plans + (plans.includes('?') ? '&' : '?') + location.search.slice(1); });
 
+  // ---- Set up: each dot fills when its step is reached, and the line fills on the way to the next ----
+  const path = $('[data-path]');
+  if (path && !calm.matches) { // with reduced motion they are simply full
+    const legs = $$('[data-leg]', path);
+    let queued = false;
+    const read = () => {
+      queued = false;
+      const mark = innerHeight * .6, tops = legs.map(l => l.getBoundingClientRect().top + 20);
+      legs.forEach((l, i) => {
+        l.classList.toggle('is-reached', tops[i] <= mark);
+        const end = i + 1 < legs.length ? tops[i + 1] : l.getBoundingClientRect().bottom;
+        l.style.setProperty('--fill', Math.max(0, Math.min(1, (mark - tops[i]) / (end - tops[i]))).toFixed(3));
+      });
+    };
+    const ask = () => { if (!queued) { queued = true; requestAnimationFrame(read); } };
+    listen(window, 'scroll', ask, { passive: true });
+    listen(window, 'resize', ask);
+    path.classList.add('is-tracking');
+    read();
+  }
+
   // ---- Hero: two people build one workflow ----
   const stage = $('[data-builder]');
   if (!stage) return;

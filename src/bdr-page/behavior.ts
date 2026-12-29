@@ -239,6 +239,7 @@ export function startPage(): () => void {
     const play = () => { last = Date.now(); card.classList.remove('is-on'); void card.offsetWidth; card.classList.add('is-on'); };
     if (calm.matches) { card.classList.add('is-on'); return; }
     onceSeen(card, .4, play);
+    if (card.matches('[data-once]')) return;
     listen(card, 'pointerenter', e => { if (e.pointerType === 'mouse' && last && Date.now() - last > 5500) play(); });
   });
 

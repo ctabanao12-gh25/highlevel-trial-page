@@ -6,7 +6,7 @@ Run it: `npm install`, then `npm run dev`.
 
 ## Copying this page into another project
 
-1. Copy the whole `src/bdr-page` folder, byte for byte, including `assets`. `manifest.json` lists all 27 files with their sizes and SHA-256 fingerprints, so the copy can be checked.
+1. Copy the whole `src/bdr-page` folder, byte for byte, including `assets`. `manifest.json` lists all 26 files with their sizes and SHA-256 fingerprints, so the copy can be checked.
 2. Show the default export of `src/bdr-page/TrialPage.tsx` at `/bdr`, with no layout, header, footer, container or padding around it.
 3. Set the title and description from `index.html`.
 
@@ -23,4 +23,4 @@ Leave the rest as it is, including the words. Styles live in `styles`, which `ca
 ## Still missing
 
 - The plan selection link.
-- Rep photos. A yellow note shows in place of the large one.
+- Rep photos. A plain silhouette shows until there is one.

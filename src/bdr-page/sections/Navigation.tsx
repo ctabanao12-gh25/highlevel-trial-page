@@ -12,7 +12,6 @@ export function Navigation() {
         </a>
         <nav id="nav-links" aria-label="On this page">
           <a href="#setup">How we get you set up</a>
-          <a href="#support">Your support team</a>
           <a href="#terms">The terms</a>
         </nav>
         <a className="btn btn-s" href={links.plans || '#'} data-missing={links.plans ? undefined : 'plan selection link'}>

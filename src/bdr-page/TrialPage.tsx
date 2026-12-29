@@ -5,8 +5,8 @@ import { startRep } from './rep';
 import { Navigation } from './sections/Navigation';
 import { Hero } from './sections/Hero';
 import { Setup } from './sections/Setup';
-import { Support } from './sections/Support';
 import { Terms } from './sections/Terms';
+import { Finish } from './sections/Finish';
 import { Footer } from './sections/Footer';
 
 const useStart = typeof window === 'undefined' ? useEffect : useLayoutEffect;
@@ -21,8 +21,8 @@ export default function TrialPage() {
       <main id="main">
         <Hero />
         <Setup />
-        <Support />
         <Terms />
+        <Finish />
       </main>
       <Footer />
       <p className="toast" role="status" data-toast="" />
